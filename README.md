@@ -80,7 +80,7 @@ Access to the raw .csv dataset included in this repo.
 
 **Bash**
 
-git clone https://github.com/milisrivastav13/Indian-Telecom-Analytics.git
+git clone https://github.com/milisrivastav13/Power-BI.git
 
 2- Open the Project:
 
